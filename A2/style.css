@@ -27,6 +27,8 @@ header {
 
 ul li {
     list-style-type: none;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease-in;
 }
 
 ul {
@@ -37,6 +39,10 @@ ul {
     font-size: 1.25rem;
     color: gray;
     cursor: pointer;
+}
+
+ul li:hover {
+    border-bottom-color: lightseagreen;
 }
 
 .btn {
@@ -73,6 +79,7 @@ main {
 
 main h1 {
     margin-top: 1.5rem;
+    color: gray;
 }
 
 main h4 {
