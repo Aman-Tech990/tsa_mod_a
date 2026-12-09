@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    padding: 1rem;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.card {
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 4px 4px 8px black;
+}
+
+.card-1 {
+    background-color: red;
+}
+
+.card-2 {
+    background-color: green;
+}
+
+.card-3 {
+    background-color: blue;
+}
+
+.card-4 {
+    background-color: yellow;
+}
+
+.spin {
+    margin-bottom: 2rem;
+    height: 48px;
+    width: 48px;
+    border: 4px solid #e0e0e0;
+    border-radius: 50%;
+    border-top: 4px solid #3498db;
+    animation: animateSpin 1s linear infinite;
+}
+
+@keyframes animateSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.fade {
+    transform: translateY(20px);
+    opacity: 0;
+    animation: animateFade 0.8s ease-in forwards;
+}
+
+@keyframes animateFade {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
