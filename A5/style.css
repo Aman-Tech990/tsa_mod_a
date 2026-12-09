@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    padding: 1.5rem;
+}
+
+.overview,
+.details,
+.reviews {
+    display: none;
+}
+
+.overview-div,
+.details-div,
+.reviews-div {
+    display: none;
+}
+
+.lower:has(.overview:checked) label[for="overview"],
+.lower:has(.details:checked) label[for="details"],
+.lower:has(.reviews:checked) label[for="reviews"] {
+    background-color: #111;
+    color: #fff;
+}
+
+.overview:checked+.overview-div,
+.details:checked+.details-div,
+.reviews:checked+.reviews-div {
+    display: block;
+}
+
+button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-area {
+    margin-block: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.secondary {
+    background-color: #e0e0e0;
+}
+
+.primary {
+    background-color: #111;
+    color: #fff;
+}
+
+.primary:hover {
+    animation: animatePrimary 1.5s;
+}
+
+@keyframes animatePrimary {
+    from {
+        background-color: #111;
+        color: #fff;
+    }
+
+    to {
+        background-color: #e0e0e0;
+        color: #111;
+    }
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    column-gap: 0.75rem;
+}
+
+.img {
+    height: 300px;
+    background-color: aqua;
+    border-radius: 10px;
+}
+
+.thumbnail-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumbnail {
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+}
+
+.thumbnail-1 {
+    background-color: red;
+}
+
+.thumbnail-2 {
+    background-color: green;
+}
+
+.thumbnail-3 {
+    background-color: blue;
+}
+
+.thumbnail-4 {
+    background-color: yellow;
+}
+
+.thumbnail-5 {
+    background-color: lightseagreen;
+}
+
+label {
+    padding: 10px 12px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-block: 2rem;
+    display: inline-block;
+}
+
+.info {
+    background-color: #e0e0e0;
+    color: #111;
+    height: fit-content;
+    width: fit-content;
+    padding: 10px;
+}
+
+.upper {
+    color: gray;
+}
+
+.upper p {
+    margin-top: 0.5rem;
+}
