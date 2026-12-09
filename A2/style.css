@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.cotainer {
+    min-height: 3000px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem;
+    background-color: antiquewhite;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: gray;
+    cursor: pointer;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.login {
+    background-color: #e0e0e0;
+    color: #111;
+}
+
+.signup {
+    background-color: #111;
+    color: #e0e0e0;
+}
+
+main {
+    padding: 0.75rem;
+}
+
+main h1 {
+    margin-top: 1.5rem;
+}
+
+main h4 {
+    margin-top: 0.5rem;
+    color: gray;
+}
